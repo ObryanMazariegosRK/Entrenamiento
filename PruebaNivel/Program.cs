@@ -61,11 +61,11 @@ bool EsPalindromo(string frase){
 
 }
 
-
+/*
 Console.WriteLine(EsPalindromo("Anita lava la tina"));
 Console.WriteLine(EsPalindromo("Hola mundo"));
 Console.WriteLine(EsPalindromo("OSO"));
-
+*/
 
 //VERSION PRO DE LA IA
 bool EsPalindromoIA(string frase)
@@ -86,10 +86,11 @@ bool EsPalindromoIA(string frase)
     return true;
 }
 
+/*
 Console.WriteLine(EsPalindromoIA("Anita lava la tina"));
 Console.WriteLine(EsPalindromoIA("Hola mundo"));
 Console.WriteLine(EsPalindromoIA("OSO"));
-
+*/
 
 /*
 APRENDIZAJES
@@ -105,6 +106,7 @@ dentro de un bucle un contador lo ideal es solo colocar j++ o j+=1 o j=j+1;
 
 
 //LLAMAMOS A LA FUNCION DEL EJERCICIO 2 
+/*
 var r1= Ejercicio2.ValoresMasGrandes(new int[]{150,900,300,899});
 Console.WriteLine($"{r1.Item1} y {r1.Item2} con los dos valores más grandes xd");
 
@@ -116,3 +118,13 @@ Console.WriteLine($"{r3.Item1} y {r3.Item2}");
 
 var r4 = Ejercicio2.ValoresMasGrandes(new int[] { 900, 900, 300 });
 Console.WriteLine($"{r4.Item1} y {r4.Item2}");  
+*/
+
+//PRUEBA DEL EJERCICIO 3
+
+Console.WriteLine(Ejercicio3.ValidarParentesis(""));
+Console.WriteLine(Ejercicio3.ValidarParentesis("{[()]}"));    // True
+Console.WriteLine(Ejercicio3.ValidarParentesis("([)]"));      // False
+Console.WriteLine(Ejercicio3.ValidarParentesis("(("));        // False
+Console.WriteLine(Ejercicio3.ValidarParentesis("())"));       // False
+Console.WriteLine(Ejercicio3.ValidarParentesis("a(b)c[d]"));  // True
