@@ -121,10 +121,22 @@ Console.WriteLine($"{r4.Item1} y {r4.Item2}");
 */
 
 //PRUEBA DEL EJERCICIO 3
-
+/*
 Console.WriteLine(Ejercicio3.ValidarParentesis(""));
 Console.WriteLine(Ejercicio3.ValidarParentesis("{[()]}"));    // True
 Console.WriteLine(Ejercicio3.ValidarParentesis("([)]"));      // False
 Console.WriteLine(Ejercicio3.ValidarParentesis("(("));        // False
 Console.WriteLine(Ejercicio3.ValidarParentesis("())"));       // False
 Console.WriteLine(Ejercicio3.ValidarParentesis("a(b)c[d]"));  // True
+*/
+
+//PRUEBA DEL EJERCICIO 4
+
+var r1= Ejercicio4.SumaObjetivo(new int []{2,7,11,15},9);
+Console.WriteLine($"[{r1[0]},{r1[1]}]");
+
+var r2= Ejercicio4.SumaObjetivo(new int []{3,2,4},6);
+Console.WriteLine($"[{r2[0]},{r2[1]}]");
+
+var r3= Ejercicio4.SumaObjetivo(new int[]{3,3},6);
+Console.WriteLine($"[{r3[0]},{r3[1]}]");
