@@ -131,7 +131,7 @@ Console.WriteLine(Ejercicio3.ValidarParentesis("a(b)c[d]"));  // True
 */
 
 //PRUEBA DEL EJERCICIO 4
-
+/*
 var r1= Ejercicio4.SumaObjetivo(new int []{2,7,11,15},9);
 Console.WriteLine($"[{r1[0]},{r1[1]}]");
 
@@ -139,4 +139,15 @@ var r2= Ejercicio4.SumaObjetivo(new int []{3,2,4},6);
 Console.WriteLine($"[{r2[0]},{r2[1]}]");
 
 var r3= Ejercicio4.SumaObjetivo(new int[]{3,3},6);
+Console.WriteLine($"[{r3[0]},{r3[1]}]");
+*/
+
+//AHORA PARA EL EJERCICIO 4 CON LA VERSION DE DICCIONARIO
+var r1= Ejercicio4.SumaOjetivoDiccionario(new int[]{2,7,11,15},100);
+Console.WriteLine($"[{r1[0]},{r1[1]}]");
+
+var r2= Ejercicio4.SumaOjetivoDiccionario(new int []{3,2,4},6);
+Console.WriteLine($"[{r2[0]},{r2[1]}]");
+
+var r3= Ejercicio4.SumaOjetivoDiccionario(new int[]{3,3},6);
 Console.WriteLine($"[{r3[0]},{r3[1]}]");
