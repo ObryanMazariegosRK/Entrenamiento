@@ -143,6 +143,7 @@ Console.WriteLine($"[{r3[0]},{r3[1]}]");
 */
 
 //AHORA PARA EL EJERCICIO 4 CON LA VERSION DE DICCIONARIO
+/*
 var r1= Ejercicio4.SumaOjetivoDiccionario(new int[]{2,7,11,15},100);
 Console.WriteLine($"[{r1[0]},{r1[1]}]");
 
@@ -151,3 +152,14 @@ Console.WriteLine($"[{r2[0]},{r2[1]}]");
 
 var r3= Ejercicio4.SumaOjetivoDiccionario(new int[]{3,3},6);
 Console.WriteLine($"[{r3[0]},{r3[1]}]");
+
+*/
+
+//EJERCICIO 5 
+var arbol= new ArbolBinario();
+int [] valores={50,30,70,20,40,60};
+foreach(int v in valores)
+{
+    arbol.Insertar(v);
+    Console.WriteLine("Inserción terminada");
+}
